@@ -26,7 +26,7 @@
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-02T15:00:20-05:00",
+ "updated": "2026-12-02T15:30:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 5,
@@ -5024,8 +5024,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 27.5,
-    "time": "15:00"
+    "price": 27.19,
+    "time": "15:30"
    }
   },
   {
@@ -5077,8 +5077,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 15.7,
-    "time": "15:00"
+    "price": 15.66,
+    "time": "15:30"
    }
   },
   {
@@ -5131,8 +5131,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 21.04,
-    "time": "15:00"
+    "price": 21.02,
+    "time": "15:30"
    }
   },
   {
@@ -5191,8 +5191,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 52.1,
-    "time": "15:00"
+    "price": 52.71,
+    "time": "15:30"
    }
   },
   {
@@ -5245,8 +5245,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 152.85,
-    "time": "15:00"
+    "price": 152.45,
+    "time": "15:30"
    }
   }
  ],
@@ -5256,8 +5256,8 @@
    "sym": "SMMT",
    "qty": 696,
    "entry": 25.83,
-   "price": 27.4183,
-   "pl_pct": 0.06149
+   "price": 27.14,
+   "pl_pct": 0.05072
   }
  ]
 }
