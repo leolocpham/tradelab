@@ -17,8 +17,8 @@
   }
  ],
  "blocked": {},
- "status": "screened",
- "updated": "2026-12-02T10:30:44-05:00",
+ "status": "trading",
+ "updated": "2026-12-02T10:30:46-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 5,
@@ -5216,5 +5216,6 @@
     "no_trade": "The setup points DOWN today, but the bot is set to long-only (no short selling), so it skips this trade."
    }
   }
- ]
+ ],
+ "alloc_per_pick": 17992.238400000002
 }
