@@ -14,11 +14,19 @@
     "GTLB",
     "NVDA"
    ]
+  },
+  {
+   "time": "10:35",
+   "kind": "entry",
+   "sym": "SMMT",
+   "qty": 696,
+   "price": 25.85,
+   "strategy": "noise"
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-02T10:30:46-05:00",
+ "updated": "2026-12-02T11:00:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 5,
@@ -5013,6 +5021,11 @@
     "position_value": 17972.15,
     "max_loss": 269.58,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 26.22,
+    "time": "11:00"
    }
   },
   {
@@ -5061,6 +5074,11 @@
     "position_value": 17990.85,
     "max_loss": 269.86,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 15.88,
+    "time": "11:00"
    }
   },
   {
@@ -5110,6 +5128,11 @@
     "position_value": 17988.3,
     "max_loss": 81.46,
     "no_trade": "The setup points DOWN today, but the bot is set to long-only (no short selling), so it skips this trade."
+   },
+   "live": {
+    "signal": 0,
+    "price": 21.23,
+    "time": "11:00"
    }
   },
   {
@@ -5165,6 +5188,11 @@
     "position_value": 17969.81,
     "max_loss": 269.55,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 52.96,
+    "time": "11:00"
    }
   },
   {
@@ -5214,8 +5242,22 @@
     "position_value": 17915.94,
     "max_loss": 168.03,
     "no_trade": "The setup points DOWN today, but the bot is set to long-only (no short selling), so it skips this trade."
+   },
+   "live": {
+    "signal": 0,
+    "price": 151.25,
+    "time": "11:00"
    }
   }
  ],
- "alloc_per_pick": 17992.238400000002
+ "alloc_per_pick": 17992.238400000002,
+ "positions": [
+  {
+   "sym": "SMMT",
+   "qty": 696,
+   "entry": 25.83,
+   "price": 26.195,
+   "pl_pct": 0.01413
+  }
+ ]
 }
