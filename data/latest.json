@@ -22,11 +22,26 @@
    "qty": 696,
    "price": 25.85,
    "strategy": "noise"
+  },
+  {
+   "time": "15:55",
+   "kind": "exit",
+   "sym": "SMMT",
+   "qty": 696,
+   "reason": "end of day",
+   "price": 27.19,
+   "pl_pct": 0.05265
+  },
+  {
+   "time": "15:55",
+   "kind": "close",
+   "equity": 100986.96,
+   "day_pl": 1030.08
   }
  ],
  "blocked": {},
- "status": "trading",
- "updated": "2026-12-02T15:30:20-05:00",
+ "status": "closed",
+ "updated": "2026-12-02T15:55:30-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 5,
@@ -5024,8 +5039,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 27.19,
-    "time": "15:30"
+    "price": 27.54,
+    "time": "15:50"
    }
   },
   {
@@ -5077,8 +5092,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 15.66,
-    "time": "15:30"
+    "price": 15.69,
+    "time": "15:50"
    }
   },
   {
@@ -5131,8 +5146,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 21.02,
-    "time": "15:30"
+    "price": 21.12,
+    "time": "15:50"
    }
   },
   {
@@ -5191,8 +5206,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 52.71,
-    "time": "15:30"
+    "price": 53.3,
+    "time": "15:50"
    }
   },
   {
@@ -5245,19 +5260,21 @@
    },
    "live": {
     "signal": 0,
-    "price": 152.45,
-    "time": "15:30"
+    "price": 152.82,
+    "time": "15:50"
    }
   }
  ],
  "alloc_per_pick": 17992.238400000002,
- "positions": [
-  {
-   "sym": "SMMT",
-   "qty": 696,
-   "entry": 25.83,
-   "price": 27.14,
-   "pl_pct": 0.05072
+ "positions": [],
+ "trades_logged": 1,
+ "eod": {
+  "equity": 100986.96,
+  "prev_equity": 99956.88,
+  "day_pl": 1030.0800000000017,
+  "day_pl_pct": 0.010305243621049343,
+  "pl_by_symbol": {
+   "SMMT": 1030.0800000000036
   }
- ]
+ }
 }

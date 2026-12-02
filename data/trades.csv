@@ -4,3 +4,4 @@ date,sym,strategy,side,gap,rvol,bt_sharpe,entry_time,entry_price,exit_time,exit_
 2026-11-24,AMD,adx,long,0.0701,1.80,3.23,12:25,408.8200,13:15,409.9100,signal,0.00098,bot
 2026-11-24,AMD,adx,long,0.0701,1.80,3.23,14:40,415.3900,15:05,409.9800,signal,-0.01274,bot
 2026-11-24,CRWV,gapfade,long,0.1209,1.51,3.58,11:35,41.8700,15:55,42.8350,end of day,0.02623,bot
+2026-12-02,SMMT,noise,long,0.0285,1.69,6.77,10:35,25.8500,15:55,27.1900,end of day,0.05265,bot
