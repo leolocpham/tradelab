@@ -80,7 +80,7 @@
   "RGTI": 1
  },
  "status": "trading",
- "updated": "2026-12-03T12:00:20-05:00",
+ "updated": "2026-12-03T12:30:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 6,
@@ -6946,8 +6946,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 276.38,
-    "time": "12:00"
+    "price": 276.99,
+    "time": "12:30"
    }
   },
   {
@@ -7006,8 +7006,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 36.57,
-    "time": "12:00"
+    "price": 36.44,
+    "time": "12:30"
    }
   },
   {
@@ -7061,8 +7061,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 12.04,
-    "time": "12:00"
+    "price": 11.97,
+    "time": "12:30"
    }
   },
   {
@@ -7115,8 +7115,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 10.74,
-    "time": "12:00"
+    "price": 10.65,
+    "time": "12:30"
    }
   },
   {
@@ -7170,8 +7170,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 34.09,
-    "time": "12:00"
+    "price": 34.13,
+    "time": "12:30"
    }
   }
  ],
@@ -7181,8 +7181,8 @@
    "sym": "CRWD",
    "qty": 66,
    "entry": 272.82,
-   "price": 276.79,
-   "pl_pct": 0.01455
+   "price": 277.08,
+   "pl_pct": 0.01561
   }
  ]
 }
