@@ -14,11 +14,74 @@
     "QBTS",
     "IONQ"
    ]
+  },
+  {
+   "time": "11:05",
+   "kind": "entry",
+   "sym": "CRWD",
+   "qty": 66,
+   "price": 272.91,
+   "strategy": "orb"
+  },
+  {
+   "time": "11:05",
+   "kind": "entry",
+   "sym": "RGTI",
+   "qty": 1523,
+   "price": 11.93,
+   "strategy": "keltner"
+  },
+  {
+   "time": "11:05",
+   "kind": "entry",
+   "sym": "QBTS",
+   "qty": 1688,
+   "price": 10.765,
+   "strategy": "squeeze"
+  },
+  {
+   "time": "11:05",
+   "kind": "entry",
+   "sym": "IONQ",
+   "qty": 534,
+   "price": 34,
+   "strategy": "keltner"
+  },
+  {
+   "time": "11:15",
+   "kind": "exit",
+   "sym": "QBTS",
+   "qty": 1688,
+   "reason": "stop",
+   "price": 10.605,
+   "pl_pct": -0.01715
+  },
+  {
+   "time": "11:15",
+   "kind": "exit",
+   "sym": "IONQ",
+   "qty": 534,
+   "reason": "stop",
+   "price": 33.47,
+   "pl_pct": -0.01646
+  },
+  {
+   "time": "11:20",
+   "kind": "exit",
+   "sym": "RGTI",
+   "qty": 1523,
+   "reason": "stop",
+   "price": 11.605,
+   "pl_pct": -0.02981
   }
  ],
- "blocked": {},
+ "blocked": {
+  "QBTS": 1,
+  "IONQ": 1,
+  "RGTI": 1
+ },
  "status": "trading",
- "updated": "2026-12-03T11:02:36-05:00",
+ "updated": "2026-12-03T11:30:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 6,
@@ -6881,6 +6944,11 @@
     "position_value": 18051.66,
     "max_loss": 456.72,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 271.33,
+    "time": "11:30"
    }
   },
   {
@@ -6936,6 +7004,11 @@
     "position_value": 18144.23,
     "max_loss": 272.16,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 36.55,
+    "time": "11:30"
    }
   },
   {
@@ -6986,6 +7059,11 @@
     "position_value": 18169.46,
     "max_loss": 562.53,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 11.73,
+    "time": "11:30"
    }
   },
   {
@@ -7035,6 +7113,11 @@
     "position_value": 18176.62,
     "max_loss": 272.65,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 10.53,
+    "time": "11:30"
    }
   },
   {
@@ -7085,8 +7168,22 @@
     "position_value": 18151.94,
     "max_loss": 576.24,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 33.3,
+    "time": "11:30"
    }
   }
  ],
- "alloc_per_pick": 18177.579
+ "alloc_per_pick": 18177.579,
+ "positions": [
+  {
+   "sym": "CRWD",
+   "qty": 66,
+   "entry": 272.82,
+   "price": 271.44,
+   "pl_pct": -0.00506
+  }
+ ]
 }
