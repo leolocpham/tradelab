@@ -106,11 +106,29 @@
    "reason": "stop",
    "price": 10.6,
    "pl_pct": -0.01852
+  },
+  {
+   "time": "14:35",
+   "kind": "exit",
+   "sym": "RGTI",
+   "qty": 1500,
+   "reason": "signal",
+   "price": 11.91,
+   "pl_pct": -0.01489
+  },
+  {
+   "time": "14:40",
+   "kind": "exit",
+   "sym": "IONQ",
+   "qty": 520,
+   "reason": "stop",
+   "price": 34.39,
+   "pl_pct": -0.01505
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-03T14:30:20-05:00",
+ "updated": "2026-12-03T15:00:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 6,
@@ -6976,8 +6994,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 274.97,
-    "time": "14:30"
+    "price": 273.16,
+    "time": "15:00"
    }
   },
   {
@@ -7036,8 +7054,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 36.27,
-    "time": "14:30"
+    "price": 36.48,
+    "time": "15:00"
    }
   },
   {
@@ -7090,9 +7108,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 1,
-    "price": 11.98,
-    "time": "14:30"
+    "signal": 0,
+    "price": 11.92,
+    "time": "15:00"
    }
   },
   {
@@ -7145,8 +7163,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 10.58,
-    "time": "14:30"
+    "price": 10.51,
+    "time": "15:00"
    }
   },
   {
@@ -7199,9 +7217,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 1,
-    "price": 34.51,
-    "time": "14:30"
+    "signal": 0,
+    "price": 34.47,
+    "time": "15:00"
    }
   }
  ],
@@ -7211,22 +7229,8 @@
    "sym": "CRWD",
    "qty": 66,
    "entry": 272.82,
-   "price": 275.05,
-   "pl_pct": 0.00817
-  },
-  {
-   "sym": "RGTI",
-   "qty": 1500,
-   "entry": 12.09,
-   "price": 12.0,
-   "pl_pct": -0.00744
-  },
-  {
-   "sym": "IONQ",
-   "qty": 520,
-   "entry": 34.915346,
-   "price": 34.542,
-   "pl_pct": -0.01069
+   "price": 272.935,
+   "pl_pct": 0.00042
   }
  ]
 }
