@@ -73,11 +73,35 @@
    "reason": "stop",
    "price": 11.605,
    "pl_pct": -0.02981
+  },
+  {
+   "time": "13:50",
+   "kind": "entry",
+   "sym": "IONQ",
+   "qty": 520,
+   "price": 34.91,
+   "strategy": "keltner"
+  },
+  {
+   "time": "13:55",
+   "kind": "entry",
+   "sym": "RGTI",
+   "qty": 1500,
+   "price": 12.115,
+   "strategy": "keltner"
+  },
+  {
+   "time": "13:55",
+   "kind": "entry",
+   "sym": "QBTS",
+   "qty": 1676,
+   "price": 10.84,
+   "strategy": "squeeze"
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-03T13:30:20-05:00",
+ "updated": "2026-12-03T14:00:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 6,
@@ -6943,8 +6967,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 274.97,
-    "time": "13:30"
+    "price": 274.65,
+    "time": "14:00"
    }
   },
   {
@@ -7003,8 +7027,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 36.29,
-    "time": "13:30"
+    "price": 36.48,
+    "time": "14:00"
    }
   },
   {
@@ -7057,9 +7081,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 0,
-    "price": 11.84,
-    "time": "13:30"
+    "signal": 1,
+    "price": 11.99,
+    "time": "14:00"
    }
   },
   {
@@ -7111,9 +7135,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 0,
-    "price": 10.54,
-    "time": "13:30"
+    "signal": 1,
+    "price": 10.67,
+    "time": "14:00"
    }
   },
   {
@@ -7166,9 +7190,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 0,
-    "price": 33.98,
-    "time": "13:30"
+    "signal": 1,
+    "price": 34.74,
+    "time": "14:00"
    }
   }
  ],
@@ -7178,8 +7202,29 @@
    "sym": "CRWD",
    "qty": 66,
    "entry": 272.82,
-   "price": 275.185,
-   "pl_pct": 0.00867
+   "price": 274.875,
+   "pl_pct": 0.00753
+  },
+  {
+   "sym": "RGTI",
+   "qty": 1500,
+   "entry": 12.09,
+   "price": 11.995,
+   "pl_pct": -0.00786
+  },
+  {
+   "sym": "QBTS",
+   "qty": 1676,
+   "entry": 10.799982,
+   "price": 10.695,
+   "pl_pct": -0.00972
+  },
+  {
+   "sym": "IONQ",
+   "qty": 520,
+   "entry": 34.915346,
+   "price": 34.83,
+   "pl_pct": -0.00244
   }
  ]
 }
