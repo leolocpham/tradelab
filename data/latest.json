@@ -97,11 +97,20 @@
    "qty": 1676,
    "price": 10.84,
    "strategy": "squeeze"
+  },
+  {
+   "time": "14:20",
+   "kind": "exit",
+   "sym": "QBTS",
+   "qty": 1676,
+   "reason": "stop",
+   "price": 10.6,
+   "pl_pct": -0.01852
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-03T14:00:20-05:00",
+ "updated": "2026-12-03T14:30:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 6,
@@ -6967,8 +6976,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 274.65,
-    "time": "14:00"
+    "price": 274.97,
+    "time": "14:30"
    }
   },
   {
@@ -7027,8 +7036,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 36.48,
-    "time": "14:00"
+    "price": 36.27,
+    "time": "14:30"
    }
   },
   {
@@ -7082,8 +7091,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 11.99,
-    "time": "14:00"
+    "price": 11.98,
+    "time": "14:30"
    }
   },
   {
@@ -7135,9 +7144,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 1,
-    "price": 10.67,
-    "time": "14:00"
+    "signal": 0,
+    "price": 10.58,
+    "time": "14:30"
    }
   },
   {
@@ -7191,8 +7200,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 34.74,
-    "time": "14:00"
+    "price": 34.51,
+    "time": "14:30"
    }
   }
  ],
@@ -7202,29 +7211,22 @@
    "sym": "CRWD",
    "qty": 66,
    "entry": 272.82,
-   "price": 274.875,
-   "pl_pct": 0.00753
+   "price": 275.05,
+   "pl_pct": 0.00817
   },
   {
    "sym": "RGTI",
    "qty": 1500,
    "entry": 12.09,
-   "price": 11.995,
-   "pl_pct": -0.00786
-  },
-  {
-   "sym": "QBTS",
-   "qty": 1676,
-   "entry": 10.799982,
-   "price": 10.695,
-   "pl_pct": -0.00972
+   "price": 12.0,
+   "pl_pct": -0.00744
   },
   {
    "sym": "IONQ",
    "qty": 520,
    "entry": 34.915346,
-   "price": 34.83,
-   "pl_pct": -0.00244
+   "price": 34.542,
+   "pl_pct": -0.01069
   }
  ]
 }
