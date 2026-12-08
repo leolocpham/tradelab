@@ -19,8 +19,10 @@ Personal day-trading research page: live Alpaca market data, built-in and custom
 `bot/run.py` runs on GitHub Actions every trading day (`.github/workflows/bot.yml`):
 1. **9:45 ET screen:** stocks priced over $5, averaging over $20M/day in traded value, gapping ≥2% with ≥1.5× relative volume.
 2. **Strategy fit:** all 29 strategies (see STRATEGIES.md) are backtested on each candidate's prior 25 trading days of 5-min bars. Each stock keeps its best strategy if it passes minimum trades, profit factor and Sharpe. The top 5 are traded.
+   - **Walk-forward guard:** strategies are picked on the older 17 days only, then must also make money (≥2 trades) on the most recent 8 days they weren't picked on. This cuts down on curve-fitting from testing 29 strategies per stock (`walk_forward`, `wf_oos_days`, `wf_min_oos_trades` in `bot/config.json`).
 3. **Trading:** every 5 minutes the chosen strategy's signal drives market orders in the Alpaca **paper** account, with a 1.5% stop. No new entries in the last 15 minutes. Everything is flattened 5 minutes before the close.
 4. Results go to `data/latest.json`, `data/days/` and `data/equity.csv`, and are shown in the **Bot** tab.
+5. **Performance report:** after each close, `bot/report.py` runs [QuantStats](https://github.com/ranaroussi/quantstats) on the daily equity (vs SPY) and writes `data/stats.json` (Bot tab card) and `data/tearsheet.html` (full tearsheet: drawdowns, monthly returns, rolling Sharpe). Manual run: `python bot/report.py`.
 
 Settings: `bot/config.json`. Secrets needed: `APCA_API_KEY_ID`, `APCA_API_SECRET_KEY` (paper keys).
 Manual run: Actions → TradeLab daily bot → Run workflow → `test` (screen only, no orders).

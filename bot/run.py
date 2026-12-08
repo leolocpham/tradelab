@@ -248,22 +248,35 @@ class Bot:
         cands = ok[: cfg["candidates_to_test"]]
         self.log(f"universe {len(syms)} stocks after dropping {dropped} funds/untradable ({', '.join(src) or 'fallback list'}) -> snapshots {len(rows)} -> passed filters {len(ok)}")
 
-        # backtest every strategy on each candidate's recent history (prior days only)
+        # backtest every strategy on each candidate's recent history (prior days only).
+        # Walk-forward guard: pick on the older in-sample days, then require the strategy
+        # to also make money on the most recent out-of-sample days it was not picked on.
         hist = self.history([r["sym"] for r in cands])
         o = self.bt_opts()
         live = self.live_stats()
+        wf = cfg.get("walk_forward", True)
+        keys = ("tot", "sharpe", "dd", "n", "win", "pf")
         for r in cands:
             x = Bars(hist.get(r["sym"], []))
             r["bars"] = x.n; res = []
             if x.n < 200: r["best"] = None; r["tests"] = []; continue
+            split, frac = self.wf_split(x) if wf else (x.n, 1.0)
+            min_tr = max(3, round(cfg["min_trades"] * frac))
             for sid in cfg["strategies"]:
-                m = backtest(x, signals(x, sid, None, cfg["allow_shorts"]), o)["m"]
+                pos = signals(x, sid, None, cfg["allow_shorts"])
+                m = backtest(x, pos, o, 0, split)["m"]
                 pf = m["pf"]; pf = 99 if pf == math.inf else (pf if math.isfinite(pf) else 0)
-                elig = (m["n"] >= cfg["min_trades"] and m["tot"] > 0 and m["sharpe"] >= cfg["min_sharpe"] and pf >= cfg["min_profit_factor"])
+                elig = (m["n"] >= min_tr and m["tot"] > 0 and m["sharpe"] >= cfg["min_sharpe"] and pf >= cfg["min_profit_factor"])
+                oos = None
+                if split < x.n:
+                    q = backtest(x, pos, o, split, x.n)["m"]
+                    oos = {k: q[k] for k in keys}
+                    oos["ok"] = q["n"] >= cfg.get("wf_min_oos_trades", 2) and q["tot"] > 0
+                    if elig and not oos["ok"]: elig = False; oos["blocked"] = True
                 score, drop = self.learn_adjust(sid, m["sharpe"], live)
                 if drop: elig = False
                 res.append({"id": sid, "name": STRATS[sid][0], "ok": elig, "score": score, "drop": drop, "live": live.get(sid),
-                            **{k: m[k] for k in ("tot", "sharpe", "dd", "n", "win", "pf")}})
+                            **{k: m[k] for k in keys}, "oos": oos})
             res.sort(key=lambda t: -t["score"])
             r["tests"] = res
             best = next((t for t in res if t["ok"]), None)
@@ -272,7 +285,9 @@ class Bot:
         self.D["learning"] = {"source": "bot paper trades (data/trades.csv)", "trades": sum(v["n"] for v in live.values()),
                               "by_strategy": {k: {"n": v["n"], "avg": v["avg"], "win": v["win"]} for k, v in live.items()},
                               "dropped": sorted({t["id"] for r in cands for t in r.get("tests", []) if t.get("drop")})}
+        wf_rej = sum(1 for r in cands for t in r.get("tests", []) if (t.get("oos") or {}).get("blocked"))
         self.D["screen"] = {"time": now.strftime("%H:%M"), "universe": len(syms), "passed": len(ok), "candidates": cands,
+                            "walk_forward": {"on": wf, "oos_days": cfg.get("wf_oos_days", 8), "min_oos_trades": cfg.get("wf_min_oos_trades", 2), "failed_oos": wf_rej},
                             "settings": {k: cfg[k] for k in ("min_abs_gap_pct", "min_rvol", "min_price", "min_avg_dollar_volume", "lookback_days", "allow_shorts", "stop_pct")}}
         self.D["picks"] = [{"sym": r["sym"], "strategy": r["best"]["id"], "strategy_name": r["best"]["name"], "params": STRATS[r["best"]["id"]][2],
                             "gap": r["gap"], "rvol": r["rvol"], "bt": r["best"]} for r in picks]
@@ -420,6 +435,13 @@ class Bot:
         f.write_text("\n".join(lines) + "\n")
         return len(rows)
 
+    def wf_split(self, x):
+        """Bar index where the last `wf_oos_days` trading days start, and the in-sample share of days."""
+        D = x.days(); K = len(D["c"]); oos = int(self.cfg.get("wf_oos_days", 8))
+        if K - oos < 5: return x.n, 1.0
+        first = D["di"].index(K - oos)
+        return first, (K - oos) / K
+
     def bt_opts(self):
         c = self.cfg
         return {"cap": 25000, "size": 1, "comm": 0, "slip": c["slippage_bps"], "stop": c["stop_pct"] / 100, "tp": 0, "eod": True}
@@ -531,6 +553,12 @@ class Bot:
         lines = f.read_text().splitlines() if f.exists() else ["date,equity,day_pl,picks"]
         lines = [l for l in lines if not l.startswith(self.day + ",")] + [f"{self.day},{eq:.2f},{eq - le:.2f},{' '.join(syms)}"]
         f.write_text("\n".join(lines) + "\n")
+        if self.cfg.get("quantstats_report", True):
+            try:  # never let reporting break the close
+                import report
+                self.D["report"] = report.build(self.data, api=self.api, log=self.log)
+            except Exception as e:
+                self.log(f"report failed: {e}")
         self.save(f"bot: close {self.day}", force=True)
 
     # ---------- entry point

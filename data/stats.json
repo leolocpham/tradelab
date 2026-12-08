@@ -1,0 +1,17 @@
+{
+ "days": 3,
+ "first": "2026-11-24",
+ "last": "2026-12-03",
+ "total_return": -0.0121,
+ "win_days": 0.3333,
+ "best_day": 0.0103,
+ "worst_day": -0.0218,
+ "max_drawdown": -0.0218,
+ "sharpe": -3.8491,
+ "sortino": -4.9997,
+ "profit_factor": 0.4645,
+ "benchmark": null,
+ "benchmark_return": null,
+ "tearsheet": "data/tearsheet.html",
+ "note": "Annualized figures (Sharpe, Sortino) are unreliable until there are about 20+ trading days."
+}
