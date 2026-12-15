@@ -61,7 +61,7 @@
   "RLAY": 1
  },
  "status": "trading",
- "updated": "2026-12-15T13:40:20-05:00",
+ "updated": "2026-12-15T14:10:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -6761,8 +6761,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 128.72,
-    "time": "13:40"
+    "price": 129.19,
+    "time": "14:10"
    }
   },
   {
@@ -6829,8 +6829,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 22.61,
-    "time": "13:40"
+    "price": 22.48,
+    "time": "14:10"
    }
   },
   {
@@ -6893,8 +6893,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 366.3,
-    "time": "13:40"
+    "price": 366.44,
+    "time": "14:10"
    }
   },
   {
@@ -6955,8 +6955,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 145.79,
-    "time": "13:40"
+    "price": 145.99,
+    "time": "14:10"
    }
   }
  ],
@@ -6966,8 +6966,8 @@
    "sym": "ANT",
    "qty": 172,
    "entry": 128.9,
-   "price": 128.7596,
-   "pl_pct": -0.00109
+   "price": 129.215,
+   "pl_pct": 0.00244
   }
  ]
 }
