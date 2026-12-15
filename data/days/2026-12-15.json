@@ -64,13 +64,18 @@
    "reason": "signal",
    "price": 129.615,
    "pl_pct": 0.00555
+  },
+  {
+   "time": "15:15",
+   "kind": "handover",
+   "reason": "job time limit; next scheduled run resumes"
   }
  ],
  "blocked": {
   "RLAY": 1
  },
- "status": "trading",
- "updated": "2026-12-15T15:10:20-05:00",
+ "status": "handover",
+ "updated": "2026-12-15T15:15:41-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -6770,8 +6775,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 130.71,
-    "time": "15:10"
+    "price": 129.75,
+    "time": "15:15"
    }
   },
   {
@@ -6838,8 +6843,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 22.71,
-    "time": "15:10"
+    "price": 22.63,
+    "time": "15:15"
    }
   },
   {
@@ -6902,8 +6907,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 367.32,
-    "time": "15:10"
+    "price": 366.73,
+    "time": "15:15"
    }
   },
   {
@@ -6964,8 +6969,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 147.1,
-    "time": "15:10"
+    "price": 147.21,
+    "time": "15:15"
    }
   }
  ],
