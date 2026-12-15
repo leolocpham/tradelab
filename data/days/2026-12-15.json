@@ -38,11 +38,22 @@
    "reason": "signal",
    "price": 129.63,
    "pl_pct": 0.01983
+  },
+  {
+   "time": "11:50",
+   "kind": "exit",
+   "sym": "RLAY",
+   "qty": 967,
+   "reason": "stop",
+   "price": 22.51,
+   "pl_pct": -0.01574
   }
  ],
- "blocked": {},
+ "blocked": {
+  "RLAY": 1
+ },
  "status": "trading",
- "updated": "2026-12-15T11:40:20-05:00",
+ "updated": "2026-12-15T12:10:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -6742,8 +6753,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 128.99,
-    "time": "11:40"
+    "price": 129.81,
+    "time": "12:10"
    }
   },
   {
@@ -6810,8 +6821,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 22.72,
-    "time": "11:40"
+    "price": 22.46,
+    "time": "12:10"
    }
   },
   {
@@ -6874,8 +6885,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 368.48,
-    "time": "11:40"
+    "price": 369.16,
+    "time": "12:10"
    }
   },
   {
@@ -6936,19 +6947,11 @@
    },
    "live": {
     "signal": 0,
-    "price": 146.43,
-    "time": "11:40"
+    "price": 145.13,
+    "time": "12:10"
    }
   }
  ],
  "alloc_per_pick": 22226.697000000004,
- "positions": [
-  {
-   "sym": "RLAY",
-   "qty": 967,
-   "entry": 22.87,
-   "price": 22.72,
-   "pl_pct": -0.00656
-  }
- ]
+ "positions": []
 }
