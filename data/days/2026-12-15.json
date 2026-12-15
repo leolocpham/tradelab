@@ -55,13 +55,22 @@
    "qty": 172,
    "price": 128.77,
    "strategy": "willr"
+  },
+  {
+   "time": "14:25",
+   "kind": "exit",
+   "sym": "ANT",
+   "qty": 172,
+   "reason": "signal",
+   "price": 129.615,
+   "pl_pct": 0.00555
   }
  ],
  "blocked": {
   "RLAY": 1
  },
  "status": "trading",
- "updated": "2026-12-15T14:10:20-05:00",
+ "updated": "2026-12-15T14:40:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -6760,9 +6769,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 1,
-    "price": 129.19,
-    "time": "14:10"
+    "signal": 0,
+    "price": 129.86,
+    "time": "14:40"
    }
   },
   {
@@ -6829,8 +6838,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 22.48,
-    "time": "14:10"
+    "price": 22.73,
+    "time": "14:40"
    }
   },
   {
@@ -6893,8 +6902,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 366.44,
-    "time": "14:10"
+    "price": 367.47,
+    "time": "14:40"
    }
   },
   {
@@ -6955,19 +6964,11 @@
    },
    "live": {
     "signal": 0,
-    "price": 145.99,
-    "time": "14:10"
+    "price": 146.06,
+    "time": "14:40"
    }
   }
  ],
  "alloc_per_pick": 22226.697000000004,
- "positions": [
-  {
-   "sym": "ANT",
-   "qty": 172,
-   "entry": 128.9,
-   "price": 129.215,
-   "pl_pct": 0.00244
-  }
- ]
+ "positions": []
 }
