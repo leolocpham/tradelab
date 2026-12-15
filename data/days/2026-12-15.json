@@ -13,11 +13,36 @@
     "TSLA",
     "MANE"
    ]
+  },
+  {
+   "time": "09:50",
+   "kind": "entry",
+   "sym": "ANT",
+   "qty": 174,
+   "price": 127.32,
+   "strategy": "willr"
+  },
+  {
+   "time": "10:05",
+   "kind": "entry",
+   "sym": "RLAY",
+   "qty": 967,
+   "price": 22.975,
+   "strategy": "orb"
+  },
+  {
+   "time": "10:10",
+   "kind": "exit",
+   "sym": "ANT",
+   "qty": 174,
+   "reason": "signal",
+   "price": 129.63,
+   "pl_pct": 0.01983
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-15T09:45:12-05:00",
+ "updated": "2026-12-15T10:10:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -6714,6 +6739,11 @@
     "position_value": 22151.88,
     "max_loss": 332.28,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 129.39,
+    "time": "10:10"
    }
   },
   {
@@ -6777,6 +6807,11 @@
     "position_value": 22216.94,
     "max_loss": 693.97,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 22.79,
+    "time": "10:10"
    }
   },
   {
@@ -6836,6 +6871,11 @@
     "position_value": 21898.48,
     "max_loss": 328.48,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 374.65,
+    "time": "10:10"
    }
   },
   {
@@ -6893,8 +6933,29 @@
     "position_value": 22192.0,
     "max_loss": 332.88,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 146.25,
+    "time": "10:10"
    }
   }
  ],
- "alloc_per_pick": 22226.697000000004
+ "alloc_per_pick": 22226.697000000004,
+ "positions": [
+  {
+   "sym": "ANT",
+   "qty": 174,
+   "entry": 127.11,
+   "price": 129.63,
+   "pl_pct": 0.01983
+  },
+  {
+   "sym": "RLAY",
+   "qty": 967,
+   "entry": 22.87,
+   "price": 22.85,
+   "pl_pct": -0.00087
+  }
+ ]
 }
