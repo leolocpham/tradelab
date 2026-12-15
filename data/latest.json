@@ -16,8 +16,8 @@
   }
  ],
  "blocked": {},
- "status": "screened",
- "updated": "2026-12-15T09:45:08-05:00",
+ "status": "trading",
+ "updated": "2026-12-15T09:45:12-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -6895,5 +6895,6 @@
     "no_trade": null
    }
   }
- ]
+ ],
+ "alloc_per_pick": 22226.697000000004
 }
