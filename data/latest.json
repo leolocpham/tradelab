@@ -53,7 +53,7 @@
   "RLAY": 1
  },
  "status": "trading",
- "updated": "2026-12-15T12:40:20-05:00",
+ "updated": "2026-12-15T13:10:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -6753,8 +6753,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 130.02,
-    "time": "12:40"
+    "price": 129.7,
+    "time": "13:10"
    }
   },
   {
@@ -6821,8 +6821,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 22.7,
-    "time": "12:40"
+    "price": 22.59,
+    "time": "13:10"
    }
   },
   {
@@ -6885,8 +6885,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 368.93,
-    "time": "12:40"
+    "price": 369.94,
+    "time": "13:10"
    }
   },
   {
@@ -6947,8 +6947,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 146.24,
-    "time": "12:40"
+    "price": 147.37,
+    "time": "13:10"
    }
   }
  ],
