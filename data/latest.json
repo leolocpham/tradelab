@@ -34,7 +34,7 @@
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-17T14:35:20-05:00",
+ "updated": "2026-12-17T15:05:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -5284,8 +5284,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 165.38,
-    "time": "14:35"
+    "price": 166.89,
+    "time": "15:05"
    }
   },
   {
@@ -5347,8 +5347,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 173.75,
-    "time": "14:35"
+    "price": 174.84,
+    "time": "15:05"
    }
   },
   {
@@ -5416,8 +5416,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 28.96,
-    "time": "14:35"
+    "price": 28.87,
+    "time": "15:05"
    }
   },
   {
@@ -5480,8 +5480,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 7.41,
-    "time": "14:35"
+    "price": 7.32,
+    "time": "15:05"
    }
   }
  ],
