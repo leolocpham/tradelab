@@ -30,11 +30,17 @@
    "reason": "signal",
    "price": 29.1001,
    "pl_pct": -0.0058
+  },
+  {
+   "time": "15:55",
+   "kind": "close",
+   "equity": 98953.38,
+   "day_pl": -129.88
   }
  ],
  "blocked": {},
- "status": "trading",
- "updated": "2026-12-17T15:35:20-05:00",
+ "status": "closed",
+ "updated": "2026-12-17T15:55:33-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -5284,8 +5290,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 166.47,
-    "time": "15:35"
+    "price": 166.61,
+    "time": "15:50"
    }
   },
   {
@@ -5347,8 +5353,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 174.87,
-    "time": "15:35"
+    "price": 174.48,
+    "time": "15:50"
    }
   },
   {
@@ -5416,8 +5422,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 29.71,
-    "time": "15:35"
+    "price": 29.58,
+    "time": "15:50"
    }
   },
   {
@@ -5480,11 +5486,38 @@
    },
    "live": {
     "signal": 0,
-    "price": 7.3,
-    "time": "15:35"
+    "price": 7.24,
+    "time": "15:50"
    }
   }
  ],
  "alloc_per_pick": 22293.7335,
- "positions": []
+ "positions": [],
+ "trades_logged": 1,
+ "eod": {
+  "equity": 98953.38,
+  "prev_equity": 99083.26,
+  "day_pl": -129.8799999999901,
+  "day_pl_pct": -0.001310816781765034,
+  "pl_by_symbol": {
+   "WOLF": -129.87999999999738
+  }
+ },
+ "report": {
+  "days": 4,
+  "first": "2026-11-24",
+  "last": "2026-12-17",
+  "total_return": -0.0134,
+  "win_days": 0.25,
+  "best_day": 0.0103,
+  "worst_day": -0.0218,
+  "max_drawdown": -0.0231,
+  "sharpe": -3.9066,
+  "sortino": -4.7989,
+  "profit_factor": 0.4386,
+  "benchmark": "SPY",
+  "benchmark_return": 0.0251,
+  "tearsheet": "data/tearsheet.html",
+  "note": "Annualized figures (Sharpe, Sortino) are unreliable until there are about 20+ trading days."
+ }
 }

@@ -12,3 +12,4 @@ date,sym,strategy,side,gap,rvol,bt_sharpe,entry_time,entry_price,exit_time,exit_
 2026-12-03,RGTI,keltner,long,0.0531,7.14,6.33,13:55,12.1150,14:35,11.9100,signal,-0.01489,bot
 2026-12-03,IONQ,keltner,long,0.0729,6.30,4.72,13:50,34.9100,14:40,34.3900,stop,-0.01505,bot
 2026-12-03,CRWD,orb,long,0.0898,3.37,7.44,11:05,272.9100,15:55,271.3900,end of day,-0.00524,bot
+2026-12-17,WOLF,adx,long,0.2902,2.84,3.99,13:45,29.1500,14:05,29.1001,signal,-0.00580,bot
