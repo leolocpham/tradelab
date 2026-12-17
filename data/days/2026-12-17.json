@@ -13,11 +13,28 @@
     "WOLF",
     "CIFR"
    ]
+  },
+  {
+   "time": "13:45",
+   "kind": "entry",
+   "sym": "WOLF",
+   "qty": 764,
+   "price": 29.15,
+   "strategy": "adx"
+  },
+  {
+   "time": "14:05",
+   "kind": "exit",
+   "sym": "WOLF",
+   "qty": 764,
+   "reason": "signal",
+   "price": 29.1001,
+   "pl_pct": -0.0058
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-17T13:36:42-05:00",
+ "updated": "2026-12-17T14:05:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 13,
@@ -5264,6 +5281,11 @@
     "position_value": 22245.34,
     "max_loss": 333.68,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 165.45,
+    "time": "14:05"
    }
   },
   {
@@ -5322,6 +5344,11 @@
     "position_value": 22169.12,
     "max_loss": 332.54,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 174.16,
+    "time": "14:05"
    }
   },
   {
@@ -5386,6 +5413,11 @@
     "position_value": 22279.6,
     "max_loss": 334.19,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 29.13,
+    "time": "14:05"
    }
   },
   {
@@ -5445,8 +5477,22 @@
     "position_value": 22293.01,
     "max_loss": 334.4,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 7.38,
+    "time": "14:05"
    }
   }
  ],
- "alloc_per_pick": 22293.7335
+ "alloc_per_pick": 22293.7335,
+ "positions": [
+  {
+   "sym": "WOLF",
+   "qty": 764,
+   "entry": 29.27,
+   "price": 29.1001,
+   "pl_pct": -0.0058
+  }
+ ]
 }
