@@ -13,11 +13,52 @@
     "CCL",
     "MU"
    ]
+  },
+  {
+   "time": "13:25",
+   "kind": "entry",
+   "sym": "IONQ",
+   "qty": 619,
+   "price": 35.92,
+   "strategy": "ibs"
+  },
+  {
+   "time": "13:25",
+   "kind": "entry",
+   "sym": "CCL",
+   "qty": 708,
+   "price": 31.445,
+   "strategy": "ichimoku"
+  },
+  {
+   "time": "13:25",
+   "kind": "entry",
+   "sym": "MU",
+   "qty": 27,
+   "price": 807.48,
+   "strategy": "vwap"
+  },
+  {
+   "time": "13:30",
+   "kind": "exit",
+   "sym": "IONQ",
+   "qty": 619,
+   "reason": "signal",
+   "price": 36.11,
+   "pl_pct": 0.00389
+  },
+  {
+   "time": "13:40",
+   "kind": "entry",
+   "sym": "IONQ",
+   "qty": 615,
+   "price": 36.19,
+   "strategy": "ibs"
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-18T13:20:29-05:00",
+ "updated": "2026-12-18T13:50:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 14,
@@ -3838,6 +3879,11 @@
     "position_value": 21934.35,
     "max_loss": 329.02,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 487.45,
+    "time": "13:50"
    }
   },
   {
@@ -3896,6 +3942,11 @@
     "position_value": 22242.85,
     "max_loss": 333.64,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 36.11,
+    "time": "13:50"
    }
   },
   {
@@ -3955,6 +4006,11 @@
     "position_value": 22263.06,
     "max_loss": 333.95,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 31.47,
+    "time": "13:50"
    }
   },
   {
@@ -4013,8 +4069,36 @@
     "position_value": 22226.99,
     "max_loss": 22.2,
     "no_trade": null
+   },
+   "live": {
+    "signal": 1,
+    "price": 808.46,
+    "time": "13:50"
    }
   }
  ],
- "alloc_per_pick": 22264.40475
+ "alloc_per_pick": 22264.40475,
+ "positions": [
+  {
+   "sym": "IONQ",
+   "qty": 615,
+   "entry": 36.18,
+   "price": 36.0797,
+   "pl_pct": -0.00277
+  },
+  {
+   "sym": "CCL",
+   "qty": 708,
+   "entry": 31.46,
+   "price": 31.465,
+   "pl_pct": 0.00016
+  },
+  {
+   "sym": "MU",
+   "qty": 27,
+   "entry": 807.29,
+   "price": 809.2012,
+   "pl_pct": 0.00237
+  }
+ ]
 }
