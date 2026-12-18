@@ -54,11 +54,36 @@
    "qty": 615,
    "price": 36.19,
    "strategy": "ibs"
+  },
+  {
+   "time": "14:00",
+   "kind": "exit",
+   "sym": "IONQ",
+   "qty": 615,
+   "reason": "signal",
+   "price": 36.39,
+   "pl_pct": 0.0058
+  },
+  {
+   "time": "14:05",
+   "kind": "entry",
+   "sym": "PANW",
+   "qty": 45,
+   "price": 486.69,
+   "strategy": "vwaprev"
+  },
+  {
+   "time": "14:05",
+   "kind": "entry",
+   "sym": "IONQ",
+   "qty": 614,
+   "price": 36.255,
+   "strategy": "ibs"
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-18T13:50:20-05:00",
+ "updated": "2026-12-18T14:20:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 14,
@@ -3881,9 +3906,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 0,
-    "price": 487.45,
-    "time": "13:50"
+    "signal": 1,
+    "price": 486.33,
+    "time": "14:20"
    }
   },
   {
@@ -3945,8 +3970,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 36.11,
-    "time": "13:50"
+    "price": 36.27,
+    "time": "14:20"
    }
   },
   {
@@ -4009,8 +4034,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 31.47,
-    "time": "13:50"
+    "price": 31.41,
+    "time": "14:20"
    }
   },
   {
@@ -4072,33 +4097,40 @@
    },
    "live": {
     "signal": 1,
-    "price": 808.46,
-    "time": "13:50"
+    "price": 803.19,
+    "time": "14:20"
    }
   }
  ],
  "alloc_per_pick": 22264.40475,
  "positions": [
   {
+   "sym": "PANW",
+   "qty": 45,
+   "entry": 486.98,
+   "price": 486.33,
+   "pl_pct": -0.00133
+  },
+  {
    "sym": "IONQ",
-   "qty": 615,
-   "entry": 36.18,
-   "price": 36.0797,
-   "pl_pct": -0.00277
+   "qty": 614,
+   "entry": 36.29,
+   "price": 36.23,
+   "pl_pct": -0.00165
   },
   {
    "sym": "CCL",
    "qty": 708,
    "entry": 31.46,
-   "price": 31.465,
-   "pl_pct": 0.00016
+   "price": 31.405,
+   "pl_pct": -0.00175
   },
   {
    "sym": "MU",
    "qty": 27,
    "entry": 807.29,
-   "price": 809.2012,
-   "pl_pct": 0.00237
+   "price": 802.385,
+   "pl_pct": -0.00608
   }
  ]
 }
