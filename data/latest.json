@@ -79,11 +79,28 @@
    "qty": 614,
    "price": 36.255,
    "strategy": "ibs"
+  },
+  {
+   "time": "14:25",
+   "kind": "exit",
+   "sym": "IONQ",
+   "qty": 614,
+   "reason": "signal",
+   "price": 36.39,
+   "pl_pct": 0.00276
+  },
+  {
+   "time": "14:50",
+   "kind": "entry",
+   "sym": "IONQ",
+   "qty": 617,
+   "price": 36.04,
+   "strategy": "ibs"
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-18T14:20:20-05:00",
+ "updated": "2026-12-18T14:50:21-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 14,
@@ -3907,8 +3924,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 486.33,
-    "time": "14:20"
+    "price": 488.29,
+    "time": "14:50"
    }
   },
   {
@@ -3970,8 +3987,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 36.27,
-    "time": "14:20"
+    "price": 36.04,
+    "time": "14:50"
    }
   },
   {
@@ -4034,8 +4051,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 31.41,
-    "time": "14:20"
+    "price": 31.45,
+    "time": "14:50"
    }
   },
   {
@@ -4097,8 +4114,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 803.19,
-    "time": "14:20"
+    "price": 802.16,
+    "time": "14:50"
    }
   }
  ],
@@ -4108,29 +4125,22 @@
    "sym": "PANW",
    "qty": 45,
    "entry": 486.98,
-   "price": 486.33,
-   "pl_pct": -0.00133
-  },
-  {
-   "sym": "IONQ",
-   "qty": 614,
-   "entry": 36.29,
-   "price": 36.23,
-   "pl_pct": -0.00165
+   "price": 488.37,
+   "pl_pct": 0.00285
   },
   {
    "sym": "CCL",
    "qty": 708,
    "entry": 31.46,
-   "price": 31.405,
-   "pl_pct": -0.00175
+   "price": 31.455,
+   "pl_pct": -0.00016
   },
   {
    "sym": "MU",
    "qty": 27,
    "entry": 807.29,
-   "price": 802.385,
-   "pl_pct": -0.00608
+   "price": 801.32,
+   "pl_pct": -0.0074
   }
  ]
 }
