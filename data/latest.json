@@ -105,11 +105,37 @@
    "reason": "signal",
    "price": 36.11,
    "pl_pct": 0.00139
+  },
+  {
+   "time": "15:25",
+   "kind": "entry",
+   "sym": "IONQ",
+   "qty": 613,
+   "price": 36.27,
+   "strategy": "ibs"
+  },
+  {
+   "time": "15:30",
+   "kind": "exit",
+   "sym": "IONQ",
+   "qty": 613,
+   "reason": "signal",
+   "price": 36.372,
+   "pl_pct": 0.00364
+  },
+  {
+   "time": "15:50",
+   "kind": "exit",
+   "sym": "PANW",
+   "qty": 45,
+   "reason": "signal",
+   "price": 487.01,
+   "pl_pct": 6e-05
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-18T15:20:20-05:00",
+ "updated": "2026-12-18T15:50:21-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 14,
@@ -3932,9 +3958,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 1,
-    "price": 487.39,
-    "time": "15:20"
+    "signal": 0,
+    "price": 489.81,
+    "time": "15:50"
    }
   },
   {
@@ -3996,8 +4022,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 36.4,
-    "time": "15:20"
+    "price": 36.46,
+    "time": "15:50"
    }
   },
   {
@@ -4060,8 +4086,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 31.55,
-    "time": "15:20"
+    "price": 31.63,
+    "time": "15:50"
    }
   },
   {
@@ -4123,8 +4149,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 802.6,
-    "time": "15:20"
+    "price": 802.94,
+    "time": "15:50"
    }
   }
  ],
@@ -4134,22 +4160,22 @@
    "sym": "PANW",
    "qty": 45,
    "entry": 486.98,
-   "price": 487.33,
-   "pl_pct": 0.00072
+   "price": 487.01,
+   "pl_pct": 6e-05
   },
   {
    "sym": "CCL",
    "qty": 708,
    "entry": 31.46,
-   "price": 31.495,
-   "pl_pct": 0.00111
+   "price": 31.455,
+   "pl_pct": -0.00016
   },
   {
    "sym": "MU",
    "qty": 27,
    "entry": 807.29,
-   "price": 802.95,
-   "pl_pct": -0.00538
+   "price": 801.54,
+   "pl_pct": -0.00712
   }
  ]
 }
