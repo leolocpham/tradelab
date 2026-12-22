@@ -18,11 +18,26 @@
    "qty": 2173,
    "price": 41.135,
    "strategy": "connors"
+  },
+  {
+   "time": "15:35",
+   "kind": "exit",
+   "sym": "MP",
+   "qty": 2173,
+   "reason": "signal",
+   "price": 40.84,
+   "pl_pct": -0.00535
+  },
+  {
+   "time": "15:55",
+   "kind": "close",
+   "equity": 98857.79,
+   "day_pl": -477.13
   }
  ],
  "blocked": {},
- "status": "trading",
- "updated": "2026-12-22T15:25:20-05:00",
+ "status": "closed",
+ "updated": "2026-12-22T15:55:35-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 22,
@@ -1671,20 +1686,39 @@
     "no_trade": null
    },
    "live": {
-    "signal": 1,
-    "price": 40.73,
-    "time": "15:25"
+    "signal": 0,
+    "price": 40.76,
+    "time": "15:50"
    }
   }
  ],
  "alloc_per_pick": 89401.428,
- "positions": [
-  {
-   "sym": "MP",
-   "qty": 2173,
-   "entry": 41.059572,
-   "price": 40.7,
-   "pl_pct": -0.00876
+ "positions": [],
+ "trades_logged": 1,
+ "eod": {
+  "equity": 98857.79,
+  "prev_equity": 99334.92,
+  "day_pl": -477.13000000000466,
+  "day_pl_pct": -0.004803245424670477,
+  "pl_by_symbol": {
+   "MP": -477.13000000000466
   }
- ]
+ },
+ "report": {
+  "days": 6,
+  "first": "2026-11-24",
+  "last": "2026-12-22",
+  "total_return": -0.0143,
+  "win_days": 0.3333,
+  "best_day": 0.0103,
+  "worst_day": -0.0218,
+  "max_drawdown": -0.024,
+  "sharpe": -3.441,
+  "sortino": -4.0894,
+  "profit_factor": 0.5019,
+  "benchmark": "SPY",
+  "benchmark_return": 0.0344,
+  "tearsheet": "data/tearsheet.html",
+  "note": "Annualized figures (Sharpe, Sortino) are unreliable until there are about 20+ trading days."
+ }
 }
