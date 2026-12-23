@@ -12,11 +12,19 @@
     "UUUU",
     "USAR"
    ]
+  },
+  {
+   "time": "15:25",
+   "kind": "entry",
+   "sym": "UUUU",
+   "qty": 4257,
+   "price": 6.965,
+   "strategy": "squeeze"
   }
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-23T15:10:20-05:00",
+ "updated": "2026-12-23T15:40:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 23,
@@ -2481,8 +2489,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 5.62,
-    "time": "15:10"
+    "price": 5.71,
+    "time": "15:40"
    }
   },
   {
@@ -2549,9 +2557,9 @@
     "no_trade": null
    },
    "live": {
-    "signal": 0,
-    "price": 6.97,
-    "time": "15:10"
+    "signal": 1,
+    "price": 6.98,
+    "time": "15:40"
    }
   },
   {
@@ -2613,11 +2621,19 @@
    },
    "live": {
     "signal": 0,
-    "price": 6.75,
-    "time": "15:10"
+    "price": 6.67,
+    "time": "15:40"
    }
   }
  ],
  "alloc_per_pick": 29656.782000000003,
- "positions": []
+ "positions": [
+  {
+   "sym": "UUUU",
+   "qty": 4257,
+   "entry": 6.97,
+   "price": 6.99,
+   "pl_pct": 0.00287
+  }
+ ]
 }
