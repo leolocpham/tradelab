@@ -20,11 +20,26 @@
    "qty": 4257,
    "price": 6.965,
    "strategy": "squeeze"
+  },
+  {
+   "time": "15:55",
+   "kind": "exit",
+   "sym": "UUUU",
+   "qty": 4257,
+   "reason": "end of day",
+   "price": 6.45,
+   "pl_pct": -0.07461
+  },
+  {
+   "time": "15:55",
+   "kind": "close",
+   "equity": 96726.38,
+   "day_pl": -2129.56
   }
  ],
  "blocked": {},
- "status": "trading",
- "updated": "2026-12-23T15:40:20-05:00",
+ "status": "closed",
+ "updated": "2026-12-23T15:55:34-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 23,
@@ -2489,8 +2504,8 @@
    },
    "live": {
     "signal": 0,
-    "price": 5.71,
-    "time": "15:40"
+    "price": 5.72,
+    "time": "15:50"
    }
   },
   {
@@ -2558,8 +2573,8 @@
    },
    "live": {
     "signal": 1,
-    "price": 6.98,
-    "time": "15:40"
+    "price": 6.96,
+    "time": "15:50"
    }
   },
   {
@@ -2621,19 +2636,38 @@
    },
    "live": {
     "signal": 0,
-    "price": 6.67,
-    "time": "15:40"
+    "price": 6.64,
+    "time": "15:50"
    }
   }
  ],
  "alloc_per_pick": 29656.782000000003,
- "positions": [
-  {
-   "sym": "UUUU",
-   "qty": 4257,
-   "entry": 6.97,
-   "price": 6.99,
-   "pl_pct": 0.00287
+ "positions": [],
+ "trades_logged": 1,
+ "eod": {
+  "equity": 96726.38,
+  "prev_equity": 98855.94,
+  "day_pl": -2129.5599999999977,
+  "day_pl_pct": -0.021542054023258483,
+  "pl_by_symbol": {
+   "UUUU": -2129.559999999994
   }
- ]
+ },
+ "report": {
+  "days": 7,
+  "first": "2026-11-24",
+  "last": "2026-12-23",
+  "total_return": -0.0355,
+  "win_days": 0.2857,
+  "best_day": 0.0103,
+  "worst_day": -0.0218,
+  "max_drawdown": -0.045,
+  "sharpe": -6.5878,
+  "sortino": -6.8903,
+  "profit_factor": 0.285,
+  "benchmark": "SPY",
+  "benchmark_return": 0.0433,
+  "tearsheet": "data/tearsheet.html",
+  "note": "Annualized figures (Sharpe, Sortino) are unreliable until there are about 20+ trading days."
+ }
 }
