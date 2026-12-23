@@ -16,7 +16,7 @@
  ],
  "blocked": {},
  "status": "trading",
- "updated": "2026-12-23T14:41:18-05:00",
+ "updated": "2026-12-23T15:10:20-05:00",
  "learning": {
   "source": "bot paper trades (data/trades.csv)",
   "trades": 23,
@@ -2478,6 +2478,11 @@
     "position_value": 29656.61,
     "max_loss": 444.85,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 5.62,
+    "time": "15:10"
    }
   },
   {
@@ -2542,6 +2547,11 @@
     "position_value": 29652.85,
     "max_loss": 444.79,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 6.97,
+    "time": "15:10"
    }
   },
   {
@@ -2600,8 +2610,14 @@
     "position_value": 29656.1,
     "max_loss": 444.84,
     "no_trade": null
+   },
+   "live": {
+    "signal": 0,
+    "price": 6.75,
+    "time": "15:10"
    }
   }
  ],
- "alloc_per_pick": 29656.782000000003
+ "alloc_per_pick": 29656.782000000003,
+ "positions": []
 }
